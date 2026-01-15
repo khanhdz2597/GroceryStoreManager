@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\GroceryStoreManager.DAL\GroceryStoreManager.DAL.csproj" />
+    <ProjectReference Include="..\GroceryStoreManager.Entities\GroceryStoreManager.Entities.csproj" />
+  </ItemGroup>
+
+</Project>
